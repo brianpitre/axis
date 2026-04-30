@@ -675,7 +675,7 @@
       <dl class="hero__meta" aria-label="Show metadata">
         <div><dt>Stage</dt><dd>Main</dd></div>
         <div><dt>Acts</dt><dd>02</dd></div>
-        <div><dt>Scenes</dt><dd>11</dd></div>
+        <div><dt>Scenes</dt><dd>13</dd></div>
         <div><dt>Hero Element</dt><dd>The Square</dd></div>
       </dl>
 
@@ -812,6 +812,10 @@
             <li class="cue">
               <span class="cue__tag cue__tag--note">Note</span>
               <p class="cue__text">Drummers begin one beat at a time. Call and response between them.</p>
+            </li>
+            <li class="cue">
+              <span class="cue__tag cue__tag--light">Light</span>
+              <p class="cue__text">Xyloband wristbands light in groups along with the drum hits.</p>
             </li>
           </ul>
         </div>
@@ -979,6 +983,10 @@
               <span class="cue__tag cue__tag--light">Light</span>
               <p class="cue__text">Add green effects lighting as the quotes intensify.</p>
             </li>
+            <li class="cue">
+              <span class="cue__tag cue__tag--light">Light</span>
+              <p class="cue__text">Wristbands light in waves of concentric arcs.</p>
+            </li>
           </ul>
         </div>
       </li>
@@ -998,36 +1006,70 @@
               <span class="cue__tag cue__tag--light">Light</span>
               <p class="cue__text">Effects lighting strobes through the absorption.</p>
             </li>
+            <li class="cue">
+              <span class="cue__tag cue__tag--light">Light</span>
+              <p class="cue__text">Wristbands strobe.</p>
+            </li>
           </ul>
         </div>
       </li>
 
       <!-- Scene 11 -->
-      <li class="scene" data-osc-mode="sine-then-flat">
+      <li class="scene" data-osc-mode="washed-build">
         <div class="scene__num">11</div>
         <div>
-          <h3 class="scene__title">The Sine Wave</h3>
-          <p class="scene__hint"><span class="beat">CUE</span> · final drop · omni-present voice</p>
+          <h3 class="scene__title">Bridge of "Washed" <span class="pulse" aria-hidden="true"><i></i><i></i><i></i></span></h3>
+          <p class="scene__hint"><span class="beat">CUE</span> · band in · beat resolves</p>
           <ul class="cues">
             <li class="cue">
-              <span class="cue__tag cue__tag--hit">Hit</span>
-              <p class="cue__text">End on one massive sine-wave drop.</p>
+              <span class="cue__tag cue__tag--sfx">SFX</span>
+              <p class="cue__text">The beat builds into the bridge of "Washed."</p>
+            </li>
+            <li class="cue">
+              <span class="cue__tag cue__tag--note">Note</span>
+              <p class="cue__text">Band joins in strong.</p>
+            </li>
+          </ul>
+        </div>
+      </li>
+
+      <!-- Scene 12 -->
+      <li class="scene" data-osc-mode="chant">
+        <div class="scene__num">12</div>
+        <div>
+          <h3 class="scene__title">Students Emerge</h3>
+          <p class="scene__hint"><span class="beat">CUE</span> · students on · backlight up</p>
+          <ul class="cues">
+            <li class="cue">
+              <span class="cue__tag cue__tag--move">Move</span>
+              <p class="cue__text">Students emerge on stage chanting the lyrics to "Washed."</p>
             </li>
             <li class="cue">
               <span class="cue__tag cue__tag--light">Light</span>
-              <p class="cue__text">Blackout.</p>
+              <p class="cue__text">Backlighting on students.</p>
             </li>
+          </ul>
+        </div>
+      </li>
+
+      <!-- Scene 13 -->
+      <li class="scene" data-osc-mode="anthem">
+        <div class="scene__num">13</div>
+        <div>
+          <h3 class="scene__title">Final Bridge · Into Worship</h3>
+          <p class="scene__hint"><span class="beat">CUE</span> · last quote · transition</p>
+          <ul class="cues">
             <li class="cue">
-              <span class="cue__tag cue__tag--video">Video</span>
-              <p class="cue__text">Oscilloscope line is flat with random distortion.</p>
-            </li>
-            <li class="cue">
-              <span class="cue__tag cue__tag--sfx">SFX</span>
-              <p class="cue__text">High-pitched sine-wave effect underneath.</p>
+              <span class="cue__tag cue__tag--hit">Hit</span>
+              <p class="cue__text">End on one massive bridge in the song, "Washed."</p>
             </li>
             <li class="cue">
               <span class="cue__tag cue__tag--vo">VO</span>
-              <p class="cue__text">Massive, omni-present voice speaks the final quote.</p>
+              <p class="cue__text">Massive, omni-present voice speaks the last quote.</p>
+            </li>
+            <li class="cue">
+              <span class="cue__tag cue__tag--note">Note</span>
+              <p class="cue__text">Go into the first worship song in the set.</p>
             </li>
           </ul>
         </div>
@@ -1038,9 +1080,9 @@
 
   <!-- CLOSING OSC -->
   <div class="wrap"><div class="osc-strip" aria-hidden="true">
-    <span class="osc-strip__label">END</span>
-    <canvas class="osc-divider" data-mode="flat"></canvas>
-    <span class="osc-strip__readout" data-osc-readout>—</span>
+    <span class="osc-strip__label">→ WORSHIP</span>
+    <canvas class="osc-divider" data-mode="anthem"></canvas>
+    <span class="osc-strip__readout" data-osc-readout>BRIDGE · FULL</span>
   </div></div>
 
 </main>
@@ -1053,7 +1095,7 @@
     </div>
     <div class="footer__credits">
       <div><span>Document</span><strong>Monday Opener</strong></div>
-      <div><span>Format</span><strong>Two-Act / 11 Scenes</strong></div>
+      <div><span>Format</span><strong>Two-Act / 13 Scenes</strong></div>
       <div><span>Hero Element</span><strong>26' × 26' LED Square</strong></div>
       <div><span>Status</span><strong>In Development</strong></div>
     </div>
@@ -1080,6 +1122,9 @@
     grow:           { amp: 22, freq: 0.022, noise: 0.18, color: '#FFB37C', readout: 'GROWING · UNITY', pulse: true },
     particles:      { amp: 28, freq: 0.038, noise: 0.70, color: '#FFB37C', readout: 'PARTICLE FIELD' },
     'sine-then-flat': { amp: 24, freq: 0.020, noise: 0.04, color: '#FFB37C', readout: 'SINE · 7000 Hz' },
+    'washed-build':   { amp: 30, freq: 0.026, noise: 0.18, color: '#FFB37C', readout: 'WASHED · BRIDGE', pulse: true },
+    chant:            { amp: 36, freq: 0.022, noise: 0.22, color: '#FFB37C', readout: 'CHANT · UNITY',   pulse: true },
+    anthem:           { amp: 52, freq: 0.030, noise: 0.30, color: '#FFB37C', readout: 'BRIDGE · FULL',   pulse: true },
   };
 
   let currentMode = 'idle';
